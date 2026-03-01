@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop | NovaCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">NovaCart</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+</header>
+
+<h2 class="page-title">All Products</h2>
+
+<div class="product-grid">
+
+    <div class="card">
+        <img src="images/product1.jpg">
+        <h3>Wireless Headphones</h3>
+        <p>$79</p>
+        <button onclick="addToCart('Wireless Headphones',79)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/product2.jpg">
+        <h3>Smart Watch</h3>
+        <p>$129</p>
+        <button onclick="addToCart('Smart Watch',129)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/product3.jpg">
+        <h3>Bluetooth Speaker</h3>
+        <p>$59</p>
+        <button onclick="addToCart('Bluetooth Speaker',59)">Add to Cart</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
